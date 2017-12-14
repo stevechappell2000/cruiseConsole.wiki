@@ -28,6 +28,12 @@ The Demo runs a sample JSON file called getDate;
 	}
 }
 ````
+The structure above is used for CSE requests. You must supply;
+<ul>
+ <li>Application and Parameters (just the two are required, but they can have any value). 
+ <li>Credentials with the username and password parameters. You can (should) override and implement your own.
+ <li>An array of Services. These are the actions supported by whatever plugins you include. The CSE support2 two actions, so (getSystemDate and Info) so no plugins are required for this test.
+</ul>
 
 The main function of cruiseConsole is simply;
 ````
