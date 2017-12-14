@@ -1,5 +1,34 @@
 The Cruise Console application is a simple demo for testing the engine. The code requires Cruise Service engine (CSE) which is included as a jar. To access the CSE source, pull down the '[Cruise](https://github.com/stevechappell2000/cruise)' code.
 
+The Demo runs a sample JSON file called getDate;
+````
+
+{"Application":
+	{
+	    "parameters": {
+	        "name": "CruiseDirector",
+	        "id": "Generated"
+	    },
+	    "services": [
+	        {
+	            "parameters": {
+	                "pluginName": "CruiseCorePlugin",
+	                "action": "getSystemDate",
+	                "timeZone": "UTC",
+	                "service": "~UUID"
+	            }
+	        }
+	    ],
+	    "credentials": {
+	        "parameters": {
+	            "username": "admin",
+	            "password": "admin"
+	        }
+	    }
+	}
+}
+````
+
 The main function of cruiseConsole is simply;
 ````
 public class App 
